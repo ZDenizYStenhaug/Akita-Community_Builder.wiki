@@ -2,4 +2,6 @@ Git is one of the version control systems and is the most widespread one. It is 
 
 What's great about git is that anything to make the project more interesting and comprehensible from videos to pdfs.
 
+A good resouce to use git on command line: https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
+
 There are many GUIs like GitHub Desktop, Sourcetree, etc. In this project, I will use Sourcetree to manage my repsitory.
