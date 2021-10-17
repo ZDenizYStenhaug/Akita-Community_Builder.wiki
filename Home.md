@@ -1,7 +1,6 @@
 Welcome to the swe573-Project wiki!
 ### Research
-
-this is my research
+ + [Git](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Git)
 
 ### Documentation
 
