@@ -1,4 +1,5 @@
-Welcome to the swe573-Project wiki!
+Welcome to the swe573-Project wiki! Please find my research and documentation below.
+
 ### Research
  + [Git](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Git)
  + [Wikidata](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Wikidata)
