@@ -22,5 +22,6 @@ There shall be the services that the member offers on their profile page.
 ### Reputation points
 
 
+##[Page Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas)
 
 
