@@ -1,1 +1,0 @@
-![Profile page overview](images/ProfilePageOverview.png)
