@@ -24,4 +24,4 @@ There shall be the services that the member offers on their profile page.
 
 ## [Page Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas)
 
-
+A few design ideas for the future.
