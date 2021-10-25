@@ -1,6 +1,7 @@
 # Requirements
-* [Design Ideas][designIdeas]
 * [Requirements][requirements]
+* [Design Ideas][designIdeas]
+
 # Research
 * [Wikidata][wikidata]
 * [Git][git]
