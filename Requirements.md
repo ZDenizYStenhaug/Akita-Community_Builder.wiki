@@ -12,7 +12,7 @@
 
 + Every service shall have tags associated with it.
 
-+ Creating a service, members shall be asked to enter the kind of service, a description, estimated duration, any limitation on time and tags for it.
++ Creating a service, members shall be asked to enter the kind of service, a description, estimated duration, the location (optional) and any limitation on time and tags for it.
 
 + Members shall be able to use these tags when searching for a service.
 
