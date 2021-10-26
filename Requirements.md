@@ -22,7 +22,9 @@
 
 + During the service, a link for the event shall be accessible from both the receiving and offering member accounts.
 
-+ Once the service is done or the time limit is over, the receiving party can rate and comment on the service and offering member on the event's link.
++ If the service exceeds the expected time, one of the parties shall be able to go to the event's page and add more time.
+
++ Once the time limit is over, the receiving party can rate and comment on the service and offering member on the event's link.
 
 + If a (receiving or offering) member does not show up for a service, the other party shall be able to report for no show on the event's link.
 
