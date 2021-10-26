@@ -18,6 +18,10 @@
 
 + If a member searches for and can't find a service, they shall be able to request it.
 
++ Members shall be able to search the requested services.
+
++ If member wants to offer a requested service, they shall be able to do clicking on the service request.
+
 + Requesting a service, members shall be asked to enter the kind of service, description, estimated duration, and tags for it.
 
 + During the service, a link for the event shall be accessible from both the receiving and offering member accounts.
