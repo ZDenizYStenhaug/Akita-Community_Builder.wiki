@@ -64,6 +64,8 @@
 
 + If a member can't find their interest in the existing tags, they shall be able to create a new tag.
 
++ There shall be a list of tags (about hate, self-harm, etc) that can't be created.
+
 + There shall be a timeline of events in the member's profile page.
 
 + Members shall not gain/lose time credit for creating/joining events.
