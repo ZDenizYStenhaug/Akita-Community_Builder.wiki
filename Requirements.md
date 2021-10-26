@@ -62,6 +62,8 @@
 
 + Every member shall select their interests after signing up.
 
++ If a member can't find their interest in the existing tags, they shall be able to create a new tag.
+
 + There shall be a timeline of events in the member's profile page.
 
 + Members shall not gain/lose time credit for creating/joining events.
