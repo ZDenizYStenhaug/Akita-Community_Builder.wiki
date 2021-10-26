@@ -14,18 +14,38 @@
 
 + Creating a service, members shall be asked to enter the kind of service, a description, estimated duration, any limitation on time and tags for it.
 
++ Members shall be able to use these tags when searching for a service.
+
 + If a member searches for and can't find a service, they shall be able to request it.
 
 + Requesting a service, members shall be asked to enter the kind of service, description, estimated duration, and tags for it.
 
-+ During the service, a link shall be accessible from both the receiving and offering member accounts. 
++ During the service, a link for the event shall be accessible from both the receiving and offering member accounts.
 
-+ 
++ Once the service is done or the time limit is over, the receiving party can rate and comment on the service and offering member on the event's link.
 
-
-+Once the service is done, the receiving party  
++ If a (receiving or offering) member does not show up for a service, the other party shall be able to report for no show on the event's link.
 
 + The time credits shall be given/taken after the service is over.
+
+
+### Rating/Reputation points
+
++ After sign-up, every member start out with 10 reputation points.
+
++ After every service, the member(s) who took the service are asked to rate the member who gave the service.
+
++ In the rating, the receiving member(s) shall rate the member who offered the service from 0 - 5.
+
++ This rating shall be added to the member's reputation points.
+
++ In the case of no show, the member shall lose 10 reputation points.
+
++ If a member cancels a service on the same day, they shall lose 7 reputation points.
+
++ If a member cancels the day before the service, they shall lose 5 reputation points.
+
++ If a member's reputation point goes to negative, they shall be blocked from the platform for 10 days.
 
 
 ### Profiles
@@ -55,26 +75,6 @@
 + Before a member blocks another member, the reason for it shall be asked.
 
 + Every member shall have reputation points.
-
-### Rating/Reputation points
-
-+ After every service, the member(s) who took the service are asked to rate the member who gave the service.
-
-+ In the rating, the receiving member(s) shall rate the member who offered the service from 0 - 5.
-
-+ This rating shall be added to the member's reputation points.
-
-+ If a receiving member does not show up for the service, the offering member 
-
-### Searching for services
-
-+ 
-
-
-
-
-### Reputation points
-
 
 
 [Page Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas) - a few ideas for the future.
