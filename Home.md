@@ -1,11 +1,17 @@
 Welcome to the swe573-Project wiki! Please find my research and documentation below.
 
+## Glossary
+The glossary contains the definitions of the words and concepts particular to this project. It's aim is to eliminate ant misunderstanding and ambiguity.
++ [Glossary](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Glossary)
+
 ## Research
+The pages below contain the research performed before and during this project.
  + [Git](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Git)
  + [Wikidata](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Wikidata)
 
 
 ## Requirement Elicitation
+The pages below contain the requirements and additional documentation like user stories or desing pages of requirements elicitation.
 + [Requirements](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Requirements)
 + [User Stories](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/User-Stories)
 + [Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas)
