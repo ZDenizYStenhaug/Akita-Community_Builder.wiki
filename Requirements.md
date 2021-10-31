@@ -4,7 +4,7 @@
 
 ## Tags
 2. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
-2. If a member cannot find a tag, they shall be able to create a service.
+3. If a member cannot find a tag, they shall be able to create a service.
 There shall be some illegal tags (about hate, racism, self-harm, etc).
 
 ## Member profiles
