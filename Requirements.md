@@ -1,65 +1,98 @@
 ## General
 1. There shall be no limit for the number of users on the platform.
-1. There shall be a rules & regulations page that explains the aim and general rules of the platform.
+1. Time credits shall be the credits for giving and taking a service.
+1. Every time credit shall have the same value.
+1. There shall be a rules & regulations page that explains the aim, general rules and the moralde of the platform.
+1. Every guest or member shall be able to browse any service, event and profile.
 
 ## Tags
-2. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
-3. If a member cannot find a tag, they shall be able to create a service.
+1. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
+1. If a member cannot find a tag, they shall be able to create a service.
 There shall be some illegal tags (about hate, racism, self-harm, etc).
 
 ## Member profiles
-Members shall have a profile page.
-Members shall enter their name, a password, email address when signing up
-Members shall have the choice to select tags for things they are good at during or after signup.
-Members shall have the choice to select tags for things that they want to learn during or after signup.
-Members shall have the choice to add a profile picture during and after signup.
-Members shall have the choice to add their location during and after signup.
-Members shall have their name, profile picture(empty if not uploaded), location(if entered), the things they are good at,
+1. Members shall have a profile page.
+1. Members shall enter their name, a password, email address when signing up.
+1. Members shall have the choice to select tags for things they are good at during or after signup.
+1. Members shall have the choice to select tags for things that they want to learn during or after signup.
+1. Members shall have the choice to add a profile picture during and after signup.
+1. Members shall have the choice to add their location during and after signup.
+1. Members shall have their name, profile picture(empty if not uploaded), location(if entered), the things they are good at,
 and their interests on their profile page.
-Members shall be able to edit their profile page anytime.
-Members shall be able to follow each other.
-Members shall be able to block another member.
-Before a member blocks another member, they shall be sent to a page where they state the reason as text.
-Members shall have the events that they organized on their "event" page.
-Members shall have the services that they offer on their "services" page.
-Members shall have their timeline on their "timeline" page.
-The timeline of a member shall contain the events that the members will be attending.
+1. Members shall be able to edit their profile page anytime.
+1. Members shall be able to follow each other.
+1. Members shall be able to block another member.
+1. Before a member blocks another member, they shall be sent to a page where they state the reason as text.
+1. Members shall have the events that they organized on their "event" page.
+1. Members shall have the services that they offer on their "services" page.
+1. Members shall have their timeline on their "timeline" page.
+1. The timeline of a member shall contain the events that the members will be attending.
 
 ### Badges
-The badges of a member shall be visible to every other member and guest.
-The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" tag.
-The members who have given/taken more than 10 services from a newcomer shall have a "mentor" tag.
-The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" tag.
-The members who have given/taken more than 20 services shall have the regular tag.
-The members who have organized more than 10 services shall have the "community builder" tag.
+1. The badges of a member shall be visible to every other member and guest.
+1. The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" tag.
+1. The members who have given/taken more than 10 services from a newcomer shall have a "mentor" tag.
+1. The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" tag.
+1. The members who have given/taken more than 20 services shall have the regular tag.
+1. The members who have organized more than 10 services shall have the "community builder" tag.
 
 ### Reputation
-Every member shall have reputation points.
-New members shall have 10 reputation points by default after sign-up.
-
+1. Every member shall have reputation points.
+1. New members shall have 10 reputation points by default after sign-up.
+1. After every service, the member(s) who took the service are asked to rate the member who gave the service.
+1. In the rating, the receiving member(s) shall rate the member who offered the service from 0 to 5.
+1. This rating shall be added to the member's reputation points.
+1. In the case of no show, the member shall lose 10 reputation points.
+1. If the receiver or the offerer cancels the service after the cancellation deadline that the offerer has set, they lose 5 reputation points.
+1. If the offerer fails to choose a receiver until 5 days before the service, the offerer loses 5 reputation points.
+1. A member's reputation points cannot go below 0.
 
 ## Administrators
-3. Members shall be able to report services.
-3. Members shall be able to report other members.
-3. Admins shall receive all the report tickets.
-3. Admins shall be able to browse any services, events and remove them.
-Admins shall be able to reset the reputation credits of a member.
-Admins shall be able to remove a service, event or a member.
-
+1. Members shall be able to report services.
+1. Members shall be able to report other members.
+1. Admins shall receive all the report tickets.
+1. Admins shall be able to browse any services, events and remove them.
+1. Admins shall be able to reset the reputation credits of a member.
+1. Admins shall be able to remove a service, event or a member.
 
 ## Services
-Members shall be able to give a service.
-Members who don't have enough credits shall not be able to sign-up to a service.
-The services given by newcomers shall be promoted in the search mechanism.
+1. Members shall be able to give any kind of service as long as it is within the community rules and morale.
+1. When creating a service, members shall enter the title of the service, a description, the estimated duration, the location, 
+   select related tags, what day and time they can offer it, and the deadline for cancelling the service.
+1. When creating a service, the offerer shall be able to choose if that service is repeating.
+   
+1. Members shall be able to offer at most 10 services at a time.
+1. Members who don't have enough credits shall not be able to sign-up to a service.
+1. Members who have more than 100 credits shall not be able to open a new service or give a service.
+1. The services given by newcomers shall be promoted in the search mechanism.
+
+1. A member shall not be able to book for more than one service for the same time slot.
+1. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
+1. If the offerer fails to choose a receiver by 5 days before the service
+1. The system shall count the number of times a receiver was rejected from taking a service.
+   
+
+1. If the receiver does not show up, the receiver still lose time credits, and the offerer gains time credits.
+1. If the offerer does not show up, the receiver does not lose time credits.
 
 
-### Searching for a service
-Every member shall be able to browse any service, event and profile.
+
+### Feedback 
+1. Once a service starts, 
+
+### Time credits
+1. Every member shall have 5 credits after sign-up.
+1. Members shall have at most 100 time credits.
+1. Time credits shall increase or decrease one or more hours at a time (no minutes).
+
 
 
 ### Requesting a service
-Members who don't have enough credits shall not be able to sign-up to a service.
+1. Members who don't have enough credits shall not be able to request a service.
+1. If a member searches for a service and can't find it, they shall be able to request it.
+1. 
 
 ## Events
-Members shall be able to create events.
-Members shall not lose/gain time credits by creating/joining an event.
+1. Members shall be able to create events.
+1. Members shall not lose/gain time credits by creating/joining an event.
+1. There shall be no limit to the number of people joining an event.
