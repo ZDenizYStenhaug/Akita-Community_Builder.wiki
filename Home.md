@@ -12,6 +12,6 @@ The pages below contain the research performed before and during this project.
 
 ## Requirement Elicitation
 The pages below contain the requirements and additional documentation like user stories or desing pages of requirements elicitation.
-+ [Preliminary Requirements](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/PreliminaryRequirements)
++ [Preliminary Requirements](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Preliminary-Requirements)
 + [User Stories](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/User-Stories)
 + [Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas)
