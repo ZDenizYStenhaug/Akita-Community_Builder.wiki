@@ -41,7 +41,7 @@
 
 1. After every service, the member(s) who took the service are asked to rate the member who gave the service.
 
-1. In the rating, the receiving member(s) shall rate the member who offered the service from 0 - 5.
+1. In the rating, the receiving member(s) shall rate the member who offered the service from 0 to 5.
 
 1. This rating shall be added to the member's reputation points.
 
@@ -78,7 +78,7 @@
 
 1. There shall be the services that the member offers on their profile page.
 
-1. Members shall be able to follow eachother.
+1. Members shall be able to follow each other.
 
 1. Members shall be able to block another member.
 
