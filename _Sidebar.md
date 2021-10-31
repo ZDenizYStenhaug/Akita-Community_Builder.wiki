@@ -1,6 +1,6 @@
 # [Home][home]
 # Requirements
-* [Requirements][requirements
+* [Requirements][requirements]
 * [Preliminary Requirements][preliminaryRequirements]
 * [User Stores][userStories]
 * [Design Ideas][designIdeas]
