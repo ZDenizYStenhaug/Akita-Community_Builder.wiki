@@ -34,11 +34,11 @@ and their interests on their profile page.
 
 ### Badges
 1. The badges of a member shall be visible to every other member and guest.
-1. The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" tag.
-1. The members who have given/taken more than 10 services from a newcomer shall have a "mentor" tag.
-1. The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" tag.
-1. The members who have given/taken more than 20 services shall have the regular tag.
-1. The members who have organized more than 10 services shall have the "community builder" tag.
+1. The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" badge.
+1. The members who have given/taken more than 10 services from a newcomer shall have a "mentor" badge.
+1. The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" badge.
+1. The members who have given/taken more than 20 services shall have the regular badge.
+1. The members who have organized more than 10 services shall have the "community builder" badge.
 
 ### Reputation
 1. Every member shall have reputation points.
@@ -97,6 +97,8 @@ and their interests on their profile page.
 1. Once a member posts a service request, it shall appear in the searches of the "requests" page with a link "offer the service" 
    attached to it.
 1. The "offer the service" link shall direct the members who want to offer that service to the "new service creation" page.
+1. The "Offer the Service" page shall be identical to the "create new service" page.
+1. In the "offer the service" page, the system shall fill the fields automatically with the information that the member who requested the service entered.
 1. Once that service is created, the member who requested it gets a message with a link to the service.
 
 ## Events
