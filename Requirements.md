@@ -2,7 +2,7 @@
 1. There shall be no limit for the number of users on the platform.
 1. Time credits shall be the credits for giving and taking a service.
 1. Every time credit shall have the same value.
-1. There shall be a rules & regulations page that explains the aim, general rules and the moralde of the platform.
+1. There shall be a rules & regulations page that explains the aim, general rules and the morale of the platform.
 1. Every guest or member shall be able to browse any service, event and profile.
 1. The landing page of the platform shall be the "services" page.
 1. Every member shall have a profile page that is directly accessible from the landing page.
