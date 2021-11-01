@@ -31,6 +31,7 @@ and their interests on their profile page.
 1. Members shall have their timeline on their "timeline" page.
 1. The timeline of a member shall contain the events that the members will be attending.
 1. The timeline of a member shall be visible to other members only if the other member is following them.
+1. A separate page for messages shall be accessible from the profile page.
 
 ### Badges
 1. The badges of a member shall be visible to every other member and guest.
@@ -62,14 +63,19 @@ and their interests on their profile page.
 ## Services
 1. Members shall be able to give any kind of service as long as it is within the community rules and morale.
 1. When creating a service, members shall enter the title of the service, a description, the estimated duration, the location, 
-   the maximum number of receivers, select related tags, what day and time they can offer it, and the deadline for cancelling the service.
+   the maximum number of receivers, select related tags, what day and time they can offer it, the frequency and the deadline for cancelling the service.
+1. The deadline for cancelling a service shall not be less than a day.
 1. When creating a service, the offerer shall be able to choose if that service is repeating.
+1. Once a service is created, the service shall have its own page.
+1. The members who signed up for that service shall only be visible to the offerer of that service.
 1. Members shall be able to offer at most 10 services at a time.
 1. Members who don't have enough credits shall not be able to sign-up to a service.
 1. Members who have more than 100 credits shall not be able to open a new service or give a service.
 1. The services given by newcomers shall be promoted in the search mechanism.
 1. A member shall not be able to book for more than one service for the same time slot.
 1. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
+1. The order that the members who signed up for the same service and time slot is listed shall be from the one who was rejected the most to least.
+1. When a member signs up for a service, the offerer gets a message that contains the name of the service, the name of the member and the time slot they signed up for.
 1. If the offerer fails to choose a receiver by 5 days before the service, that service is cancelled, and the offerer loses 5 reputation points.
 1. The system shall count the number of times a receiver was rejected from taking a service.
 1. If the receiver does not show up, the receiver still lose time credits, and the offerer gains time credits.
@@ -93,7 +99,8 @@ and their interests on their profile page.
 1. Members who don't have enough credits shall not be able to request a service.
 1. If a member searches for a service and can't find it, they shall be able to request it.
 1. Requesting a service, members shall be asked to enter the name, a short description, the estimated duration, the location, 
-   select related tags, and the days that they request it.
+   select related tags, and the days that they request it as well as the frequency.
+1. The member who requests the service shall specify if this service will be a repeating one or not and specify its frequency.
 1. Once a member posts a service request, it shall appear in the searches of the "requests" page with a link "offer the service" 
    attached to it.
 1. The "offer the service" link shall direct the members who want to offer that service to the "new service creation" page.

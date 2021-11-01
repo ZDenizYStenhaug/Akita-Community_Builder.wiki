@@ -1,20 +1,36 @@
 ### Story 1 - offering a service
 
-Abby is a conservatory piano student in the accompaniment class. In order to get some practice, she wants to offer accompanying services to other musicians in the Platform. Signing up, the system asks her to enter her full name and username. She selects her interests among existing tags. She can't find any tag named "piano accompaniment" so she creates one.
+Abby is a conservatory piano student in the accompaniment class. In order to get some practice, she wants to offer accompanying services to other musicians on the Platform. She doesn't have an account yet so first she signs up. The system asks her to enter her name, a password and email address. She selects her interests among existing tags. She can't find any tag named "piano accompaniment", so she clicks on "create tag" button. The link opens a new tab where she can create a new tag. Back on the sign-up page, she select the piano accompaniment tag as her strong suit. She's also interested in hiking, so she selects the "nature" and "hiking" tag as her interests. She uploads her profile picture and enters "Kadıköy" as her location.
 
-After signing up, she goes to the Services section of her profile page and clicks "Offer Service" button. There, she enters "Piano accompaniment" as the name of her service, a short description, an estimated time of an hour, the place of the service, and the days that she can offer her service.
+After signing up, she goes to the Services section of her profile page and clicks the "Offer New Service" button. There, she enters "Piano accompaniment" as the name of her service, a short description, an estimated time of an hour, the place of the service. She can only offer her service on the weekends, so she selects 12.00 , 13.00 and 14.00 slots on saturdays and sundays as the time of her service. She enters 1 as te maximum number of receivers, selects the "music", "accompaniment" tags and sets the cancellation deadline to 1 week.
 
 ### Story 2 - requesting a service
 
-Hanny is a seasoned user of Platform. She is middle aged and lives alone and just had back surgery. She can do her daily tasks but won't be able to look after her little vegetable garden in her back yard. So she is searching for someone that can come once or twice a week and check on her vegetables. 
+Hanny is a seasoned user of Platform who has the "regular". She is middle-aged and lives alone and just had back surgery. She can do her daily tasks but won't be able to look after her little vegetable garden in her backyard. She is searching for someone that can come once or twice a week and check on her vegetables. 
+She logs on to the platform and searches for any service for simple gardening tasks but can't find it.
 
-She logs on to the platform and searches for a related service but can't find it. So she decides to request one. She clicks on the "request service" button on the empty search result screen. A request form appears. She enters the title for her request, a short description, the frequency of the service, the location and the estimated length of the service. After she clicks the "Done" button below the form, the request is published in the "Requests" page of the Platform. 
+In the end, she decides to request a service. She clicks on the "request service" button on the empty search result screen. A request form appears. She enters the title for her request, a short description, the location and the estimated length of the service. She enters that she needs this service every tuesday and friday between 6-7 PM and sets the frequency to weekly. After she clicks the "Done" button below the form, the request is published in the "Requests" page of the Platform. 
 
-### Story 3
+A few days later, she receives a message that a user named Toby is now offering her service, so she follows the link on the notification to sign up for that service.
 
-Tobby has recently graduated from his masters program that he was doing aside of his work. Now he has so much more free time and he wnats to go back to his old hobby gardening. He logs on to the Platform and searches the reqhested services to find if there's any about gardening.
+### Story 3 - offering a requested service
 
-He sees Hanny's request, and thinks he would want to do it. (tbc)
+Toby has finally graduated from his masters program that he was doing aside of his work. Now he has so much more free time, and he wants to get back to his old hobby gardening. He logs on to the Platform and searches the requested services to find if there's any about gardening.
+
+He sees Hanny's request, and clicks "Offer this service" button. He is directed to the service creation page where the fields are already filled by default. He enters 2 days as the deadline for cancellation. 
+
+### Story 4 - selecting among more than one member for a service
+
+A few days later, he receives a message that Hanny and a two other members signed up for his service. He clicks the link that directs him to the service's page. 
+//todo
+
+### Story 5 - loved ones meetup event in Maçka Park
+//todo
+
+### Story 5 - receiver does not show up to the service
+//todo
 
 
 
+
+ 
