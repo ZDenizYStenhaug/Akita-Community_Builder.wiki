@@ -64,20 +64,16 @@ and their interests on their profile page.
 1. When creating a service, members shall enter the title of the service, a description, the estimated duration, the location, 
    the maximum number of receivers, select related tags, what day and time they can offer it, and the deadline for cancelling the service.
 1. When creating a service, the offerer shall be able to choose if that service is repeating.
-   
 1. Members shall be able to offer at most 10 services at a time.
 1. Members who don't have enough credits shall not be able to sign-up to a service.
 1. Members who have more than 100 credits shall not be able to open a new service or give a service.
 1. The services given by newcomers shall be promoted in the search mechanism.
-
 1. A member shall not be able to book for more than one service for the same time slot.
 1. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
 1. If the offerer fails to choose a receiver by 5 days before the service, that service is cancelled, and the offerer loses 5 reputation points.
 1. The system shall count the number of times a receiver was rejected from taking a service.
-
 1. If the receiver does not show up, the receiver still lose time credits, and the offerer gains time credits.
 1. If the offerer does not show up, the receiver does not lose time credits.
-
 1. After the receiver and the offerer are set, they shall be able to access the service organization page specific for that service.
 1. On the service organization page, the offerer and the receivers can view the name, the description, the time and the place of the service.
 1. In the service organization page, they shall choose the means of communication.
@@ -109,6 +105,5 @@ and their interests on their profile page.
 1. There shall be no limit to the number of people joining an event.
 1. When creating an event, the member shall be asked to enter the name of the event, a short description, a location,
  and the day and time.
-   
 1. When a member signs-up for an event, they shall deposit 2 time credits and take them back once the event is over.
 1. If a member does not join an event that they signed-up for, they don't get their deposited time credits back.
