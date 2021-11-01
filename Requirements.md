@@ -4,6 +4,9 @@
 1. Every time credit shall have the same value.
 1. There shall be a rules & regulations page that explains the aim, general rules and the moralde of the platform.
 1. Every guest or member shall be able to browse any service, event and profile.
+1. The landing page of the platform shall be the "services" page.
+1. Every member shall have a profile page that is directly accessible from the landing page.
+1. There shall be a page for events accessible from the landing page.
 
 ## Tags
 1. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
@@ -27,6 +30,7 @@ and their interests on their profile page.
 1. Members shall have the services that they offer on their "services" page.
 1. Members shall have their timeline on their "timeline" page.
 1. The timeline of a member shall contain the events that the members will be attending.
+1. The timeline of a member shall be visible to other members only if the other member is following them.
 
 ### Badges
 1. The badges of a member shall be visible to every other member and guest.
@@ -58,7 +62,7 @@ and their interests on their profile page.
 ## Services
 1. Members shall be able to give any kind of service as long as it is within the community rules and morale.
 1. When creating a service, members shall enter the title of the service, a description, the estimated duration, the location, 
-   select related tags, what day and time they can offer it, and the deadline for cancelling the service.
+   the maximum number of receivers, select related tags, what day and time they can offer it, and the deadline for cancelling the service.
 1. When creating a service, the offerer shall be able to choose if that service is repeating.
    
 1. Members shall be able to offer at most 10 services at a time.
@@ -68,31 +72,43 @@ and their interests on their profile page.
 
 1. A member shall not be able to book for more than one service for the same time slot.
 1. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
-1. If the offerer fails to choose a receiver by 5 days before the service
+1. If the offerer fails to choose a receiver by 5 days before the service, that service is cancelled, and the offerer loses 5 reputation points.
 1. The system shall count the number of times a receiver was rejected from taking a service.
-   
 
 1. If the receiver does not show up, the receiver still lose time credits, and the offerer gains time credits.
 1. If the offerer does not show up, the receiver does not lose time credits.
 
-
+1. After the receiver and the offerer are set, they shall be able to access the service organization page specific for that service.
+1. On the service organization page, the offerer and the receivers can view the name, the description, the time and the place of the service.
+1. In the service organization page, they shall choose the means of communication.
 
 ### Feedback 
-1. Once a service starts, 
+1. After the service is over, the receiver and offerer can access a page where they can give feedback about each other.
+1. They shall be asked to rate each other from 0 to 5.
+1. Every feedback a member makes shall give them 1 reputation point.
 
 ### Time credits
 1. Every member shall have 5 credits after sign-up.
 1. Members shall have at most 100 time credits.
 1. Time credits shall increase or decrease one or more hours at a time (no minutes).
-
-
+1. Time credits shall be given/taken once the service is over.
 
 ### Requesting a service
 1. Members who don't have enough credits shall not be able to request a service.
 1. If a member searches for a service and can't find it, they shall be able to request it.
-1. 
+1. Requesting a service, members shall be asked to enter the name, a short description, the estimated duration, the location, 
+   select related tags, and the days that they request it.
+1. Once a member posts a service request, it shall appear in the searches of the "requests" page with a link "offer the service" 
+   attached to it.
+1. The "offer the service" link shall direct the members who want to offer that service to the "new service creation" page.
+1. Once that service is created, the member who requested it gets a message with a link to the service.
 
 ## Events
 1. Members shall be able to create events.
 1. Members shall not lose/gain time credits by creating/joining an event.
 1. There shall be no limit to the number of people joining an event.
+1. When creating an event, the member shall be asked to enter the name of the event, a short description, a location,
+ and the day and time.
+   
+1. When a member signs-up for an event, they shall deposit 2 time credits and take them back once the event is over.
+1. If a member does not join an event that they signed-up for, they don't get their deposited time credits back.
