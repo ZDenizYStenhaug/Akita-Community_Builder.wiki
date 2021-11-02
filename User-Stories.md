@@ -19,16 +19,16 @@ Toby has finally graduated from his masters program that he was doing aside of h
 
 He sees Hanny's request, and clicks "Offer this service" button. He is directed to the service creation page where the fields are already filled by default. He enters 2 days as the deadline for cancellation. 
 
-### Story 4 - selecting among more than one member for a service
 
-A few days later, he receives a message that Hanny and a two other members signed up for his service. He clicks the link that directs him to the service's page. 
-//todo
+### Story 4 - feedback after a service
 
-### Story 5 - loved ones meetup event in Maçka Park
-//todo
+After Toby gives his service to Hanny, they both go to the service's page and click "end service". Hanny loses 1 hour while Toby gains 1 hour. They both get a notification about this transaction. 
 
-### Story 5 - receiver does not show up to the service
-//todo
+They are directed to the "feedback" page where they can rate each other from 0 to 5 and write a small comment. 
+
+Toby loved Hanny and the cookies that she gave him on his way back. So he rates her 5 and writes a heartwarming comment. Hanny gains 5 reputation points, and Toby gains 1.
+
+On the other hand, Hanny was a bit annoyed since Toby did not do a good job, so she chooses not to rate him
 
 
 
