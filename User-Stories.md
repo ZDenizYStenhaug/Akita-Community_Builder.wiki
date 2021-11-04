@@ -28,7 +28,6 @@ They are directed to the "feedback" page where they can rate each other from 0 t
 
 Toby loved Hanny and the cookies that she gave him on his way back. So he rates her 5 and writes a heartwarming comment. Hanny gains 5 reputation points, and Toby gains 1.
 
-On the other hand, Hanny was a bit annoyed since Toby did not do a good job, so she chooses not to rate him
 
 
 
