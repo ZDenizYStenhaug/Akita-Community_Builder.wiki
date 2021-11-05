@@ -1,4 +1,5 @@
 ## General
+0. The name of the platform shall be "Akita".
 1. There shall be no limit for the number of users on the platform.
 1. Time credits shall be the credits for giving and taking a service.
 1. Every time credit shall have the same value.
@@ -18,7 +19,7 @@
 12. Members shall have a profile page.
 12. Members shall have the events that they organized on their "event" page.
 12. Members shall have the services that they offer on their "services" page.
-12. Members shall have their timeline on their "timeline" page.   
+12. Members shall have their timeline on their main profile page.   
 12. Members shall be able to follow each other.
 12. Members shall be able to block another member.
 

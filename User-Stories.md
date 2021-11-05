@@ -1,7 +1,18 @@
-### Story 1 - offering a service
+### signing-up
 
-Abby is a conservatory piano student in the accompaniment class. In order to get some practice, she wants to offer accompanying services to other musicians on the Platform. She doesn't have an account yet so first she signs up. The system asks her to enter her name, a password and email address. She selects her interests among existing tags. She can't find any tag named "piano accompaniment", so she clicks on "create tag" button. The link opens a new tab where she can create a new tag. Back on the sign-up page, she select the piano accompaniment tag as her strong suit. She's also interested in hiking, so she selects the "nature" and "hiking" tag as her interests. She uploads her profile picture and enters "Kadıköy" as her location.
+Abby is a conservatory piano student in the accompaniment class. In order to get some practice, she wants to offer accompanying services to other musicians on Akita. She doesn't have an account yet, so first she needs to register.
 
+The system asks her to enter her name, a password and email address. She selects her interests among existing tags. She can't find any tag named "piano accompaniment", so she clicks on "create tag" button. The link opens a new tab where she can create a new tag. Back on the sign-up page, she select the piano accompaniment tag as her strong suit. She's also interested in hiking, so she selects the "nature" and "hiking" tag as her interests. She uploads her profile picture and finds her location on the map. The system displays "Kadıköy, İstanbul" automatically.
+
+After she registers, the system directs her to her profile page.
+
+* signup page 
+![sign-up page](images/sign-up.png)
+
+* profile page
+ ![profile-page](images/profile.png)
+
+### Offering a service
 After signing up, she goes to the Services section of her profile page and clicks the "Offer New Service" button. There, she enters "Piano accompaniment" as the name of her service, a short description, an estimated time of an hour, the place of the service. She can only offer her service on the weekends, so she selects 12.00 , 13.00 and 14.00 slots on saturdays and sundays as the time of her service. She enters 1 as te maximum number of receivers, selects the "music", "accompaniment" tags and sets the cancellation deadline to 1 week.
 
 ### Story 2 - requesting a service
