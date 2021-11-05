@@ -44,6 +44,26 @@ After signing up, she goes to the Services section of her profile page and click
 - "New service button is only visible to Abby."
 - Members other than Abby will see "go to service" button instead of "manage service".
 
+### Selecting attendees for a service
+
+Toby is a paleontology professor in Istanbul University. In his free time he likes to go around the beaches in Istanbul to collect fossils. He thought that he could do this activity with other people, and teach them a bit about fossils and paleontology in the meanwhile.
+
+He is new to the platform, so he signs up to Akita and create the service. He selects 5 people as maximum number of participants.
+
+A few days before the service, he logs on to the system and goes to the "manage service" page of his service. He selects a slot to see who applied to join and select attendees.
+
+* service management screen
+
+![manage-service](images/manage-service.png)
+
+### Getting a service
+
+Abby sees Toby's "fossil searching" service and decides to apply. A few days later she receives an email that Toby approved of her attending the service.
+
+* service page + sign-up
+
+![service-details](images/service-details.png)
+
 ### Requesting a service
 
 Hanny is a seasoned user of Platform who has the "regular". She is middle-aged and lives alone and just had back surgery. She can do her daily tasks but won't be able to look after her little vegetable garden in her backyard. She is searching for someone that can come once or twice a week and check on her vegetables. 
@@ -53,12 +73,11 @@ In the end, she decides to request a service. She clicks on the "request service
 
 A few days later, she receives a message that a user named Toby is now offering her service, so she follows the link on the notification to sign up for that service.
 
-### Offering a requested service
+### Giving a requested service
 
 Toby has finally graduated from his masters program that he was doing aside of his work. Now he has so much more free time, and he wants to get back to his old hobby gardening. He logs on to the Platform and searches the requested services to find if there's any about gardening.
 
-He sees Hanny's request, and clicks "Offer this service" button. He is directed to the service creation page where the fields are already filled by default. He enters 2 days as the deadline for cancellation. 
-
+He sees Hanny's request, and clicks "Offer this service" button. He is directed to the service creation page where the fields are already filled by default. He enters 2 days as the deadline for cancellation.
 
 ### Feedback after a service
 
@@ -77,7 +96,7 @@ Toby loved Hanny and the cookies that she gave him on his way back. So he rates 
 
 * Event management page
 
-* 
+
 
 
  
