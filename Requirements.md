@@ -74,6 +74,7 @@ and their interests on their profile page.
    the maximum number of receivers, select related tags, what day and time they can offer it, the frequency and the deadline for cancelling the service.
 49. The deadline for cancelling a service shall not be less than a day.
 49. Once a service is created, the service shall have its own page.
+49. When a member offers a new kind of service, their followers shall receive an email.
 49. Members shall be able to offer at most 10 services at a time.
 49. For very service that a member is offering, the system shall unofficially add to the amount of the time credits that the offerer is going to gain from that service. (if a member has 90 credits and is offering 10 services that worth 1 hour each, they cannot create a new service)
 49. If any of the services of a member are repeating, and the member has the maximum amount of credits, the system shall block other members to sign up for that service.
