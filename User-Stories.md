@@ -7,9 +7,11 @@ The system asks her to enter her name, a password and email address. She selects
 After she registers, the system directs her to her profile page.
 
 * signup page 
+
 ![sign-up page](images/sign-up.png)
 
 * profile page
+
  ![profile-page](images/profile.png)
 
 ### Offering a service
