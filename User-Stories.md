@@ -1,6 +1,6 @@
 ### Landing page - services page
 
-![landing-page](images/langind-page.png)
+![landing-page](images/landing-page.png)
 
 ### Events page
 
