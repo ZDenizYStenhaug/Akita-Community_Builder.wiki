@@ -15,4 +15,3 @@ The pages below contain the requirements and additional documentation like user 
 + [Requierements](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Requirements)
 + [Preliminary Requirements](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Preliminary-Requirements)
 + [User Stories](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/User-Stories)
-+ [Design Ideas](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Page-Design-Ideas)
