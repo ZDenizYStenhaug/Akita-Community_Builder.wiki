@@ -2,7 +2,7 @@
 # Requirements
 * [Requirements][requirements]
 * [Preliminary Requirements][preliminaryRequirements]
-* [User Stores][userStories]
+* [User Stores & Mockups][userStories]
 
 # Research
 * [Wikidata][wikidata]
@@ -11,6 +11,6 @@
 [home]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki
 [requirements]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Requirements
 [preliminaryRequirements]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Preliminary-Requirements
-[userStories]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/User-Stories
+[userStories]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/User-Stories-&-Mockups
 [wikidata]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Wikidata
 [git]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Git
