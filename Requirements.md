@@ -87,9 +87,11 @@ and their interests on their profile page.
 58. A member shall not be able to book for more than one service for the same time slot.
 58. When the offerer approves of the receiver of the service, the receiver gets an email with the link to the service's page, and the email of the offerer.
 
-### Matching
+### Manage service page
+62. Only the offerer shall be able to access the manage service page.
+62. The offerer shall be able to add more time slots for the service from the service management page.
+62. The offerer shall not be able to add slots that have less than 5 days to the day of the service.
 62. When a member signs up for a service, the offerer gets a message that contains the name of the service, the name of the member and the time slot they signed up for.
-62. The members who signed up for that service shall only be visible to the offerer of that service on the service's page.
 62. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
 62. The system shall count the number of times a receiver was rejected from taking a service.
 62. The order that the members who signed up for the same service and time slot is listed shall be from the one who was rejected the most to least.
@@ -99,7 +101,7 @@ and their interests on their profile page.
 68. Members who don't have enough credits shall not be able to request a service.
 68. If a member searches for a service and can't find it, they shall be able to request it.
 68. Requesting a service, members shall be asked to enter the name, a short description, the estimated duration, the location,
-   select related tags, and the days that they request it as well as the frequency.
+   select related tags, and the days that they request it.
 68. The member who requests the service shall specify if this service will be a repeating one or not and specify its frequency.
 68. Once a member posts a service request, it shall appear in the searches of the "requests" page with a link "offer the service"
    attached to it.
@@ -108,15 +110,15 @@ and their interests on their profile page.
 68. In the "offer the service" page, the system shall fill the fields automatically with the information that the member who requested the service entered.
 68. Once that service is created, the member who requested it gets a message with a link to the "manage service" page.
 
-### Manage service page
-77. The "manage service" page shall have the name, description, time, location of the service.
-77. The "manage service" page shall have the name and emails of the parties attending the service as well as a link to their profile page.
+### Service page
+77. The "Ongoing service" page shall have the name, description, time, location of the service.
+77. The "Ongoing service" page shall have the name and emails of the parties attending the service as well as a link to their profile page.
 77. The page shall have a  "report no show" button next to the offerer's, and the receiver(s)'s  information in case a party does not show up.
 77. If the service has only one receiver, the "report no show" button automatically ends the service.
     1. If the offerer does not show up, the "report no show" button automatically ends the service.
     1. If the receiver does not show up, the receiver still lose time credits, and the offerer gains time credits.
     1. If the offerer does not show up, the receiver does not lose time credits.
-77. The "manage service" page has an "end service link".
+77. The "ongoing service" page has an "end service link".
 77. After the service is over, the receiver(s) and offerer shall click the "end service" button.
 
 ### Feedback
