@@ -20,7 +20,7 @@ After she registers, the system directs her to her profile page.
 
 * profile page
 
- ![profile-page](images/profile.png)
+ ![profile-page](images/profile-page.png)
 
 - "Edit profile" button is visible only to Abby.
 - The timeline is only visible to the members who follow Abby.
@@ -103,7 +103,13 @@ Toby loved Hanny and the cookies that she gave him on his way back. So he rates 
 
 ![create-event](images/create-event.png)
 
+* Events from the main page
+  
+![events](images/events.png)
 
+* Events page from the profile page
+
+![event-from-profile](images/events-from-profile.png)
 
 
 
