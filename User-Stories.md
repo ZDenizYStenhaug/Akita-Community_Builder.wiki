@@ -64,29 +64,38 @@ Abby sees Toby's "fossil searching" service and decides to apply. A few days lat
 
 ![service-details](images/service-details.png)
 
+* ongoing service page
+
+![ongoing-service](images/ongoing-service.png)
+
 ### Requesting a service
 
 Hanny is a seasoned user of Platform who has the "regular". She is middle-aged and lives alone and just had back surgery. She can do her daily tasks but won't be able to look after her little vegetable garden in her backyard. She is searching for someone that can come once or twice a week and check on her vegetables. 
 She logs on to the platform and searches for any service for simple gardening tasks but can't find it.
 
-In the end, she decides to request a service. She clicks on the "request service" button on the empty search result screen. A request form appears. She enters the title for her request, a short description, the location and the estimated length of the service. She enters that she needs this service every tuesday and friday between 6-7 PM and sets the frequency to weekly. After she clicks the "Done" button below the form, the request is published in the "Requests" page of the Platform. 
+In the end, she decides to request a service. She clicks on the "request service" button on the empty search result screen. A request form appears. She enters the title for her request, a short description, the location and the estimated length of the service. She enters that she needs this service every friday between 4-5 PM and sets the frequency to weekly. After she clicks the "Done" button below the form, the request is published in the "Requests" page of the Platform. 
 
 A few days later, she receives a message that a user named Toby is now offering her service, so she follows the link on the notification to sign up for that service.
 
+* requesting a service
+
+![request-service](images/request-service.png)
+
 ### Giving a requested service
 
-Toby has finally graduated from his masters program that he was doing aside of his work. Now he has so much more free time, and he wants to get back to his old hobby gardening. He logs on to the Platform and searches the requested services to find if there's any about gardening.
+Jack has finally graduated from his masters program that he was doing aside of his work. Now he has so much more free time, and he wants to get back to his old hobby gardening. He logs on to the Platform and searches the requested services to find if there's any about gardening.
 
 He sees Hanny's request, and clicks "Offer this service" button. He is directed to the service creation page where the fields are already filled by default. He enters 2 days as the deadline for cancellation.
 
 ### Feedback after a service
 
-After Toby gives his service to Hanny, they both go to the service's page and click "end service". Hanny loses 1 hour while Toby gains 1 hour. They both get a notification about this transaction. 
+After Jack gives his service to Hanny, they both go to the service's page and click "end service". Hanny loses 1 hour while Toby gains 1 hour. They both get a notification about this transaction. 
 
 They are directed to the "feedback" page where they can rate each other from 0 to 5 and write a small comment. 
 
 Toby loved Hanny and the cookies that she gave him on his way back. So he rates her 5 and writes a heartwarming comment. Hanny gains 5 reputation points, and Toby gains 1.
 
+![feedback](images/feedback.png)
 
 ### Creating an event
 
@@ -94,7 +103,6 @@ Toby loved Hanny and the cookies that she gave him on his way back. So he rates 
 
 ![create-event](images/create-event.png)
 
-* Event management page
 
 
 
