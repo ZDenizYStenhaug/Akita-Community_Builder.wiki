@@ -11,67 +11,74 @@
 1. Geolocation shall be used for the location information.
 
 ## Tags
-9. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
-9. If a member cannot find a tag, they shall be able to create a service.
-9. There shall be some illegal tags (about hate, racism, self-harm, etc).
+10. There shall be tags that will be attached to a members' skills and interests, as well as to services and events.
+10. If a member cannot find a tag, they shall be able to create a service.
+10. There shall be some illegal tags (about hate, racism, self-harm, etc).
 
 ## Member profiles
-12. Members shall have a profile page.
-12. Members shall have the events that they organized on their "event" page.
-12. Members shall have the services that they offer on their "services" page.
-12. Members shall have their timeline on their main profile page.   
-12. Members shall be able to follow each other.
-12. Members shall be able to block another member.
+13. Members shall have a profile page.
+13. Members shall have the events that they organized on their "event" page.
+13. Members shall have the services that they offer on their "services" page.
+13. Member shall have the ongoing services that they have on the "ongoing services" page.
+13. Members shall have their timeline on their main profile page.   
+13. Members shall be able to follow each other.
+13. Members shall be able to block another member.
 
 ### Sign-up
-18. Members shall enter their name, a password, email address when signing up.
-18. Members shall choose at least two tags for the things they are good at and for their interest.
-18. Members shall have the choice to edit their tags for things they are good at during or after signup.
-18. Members shall have the choice to edit their tags for things that they want to learn during or after signup.
-18. Members shall have the choice to edit their profile picture during and after signup.
-18. Members shall have the choice to edit their location during and after signup.
+20. Members shall enter their name, a password, email address when signing up.
+20. Members shall choose at least two tags for the things they are good at and for their interest.
+20. Members shall have the choice to edit their tags for things they are good at during or after signup.
+20. Members shall have the choice to edit their tags for things that they want to learn during or after signup.
+20. Members shall have the choice to edit their profile picture during and after signup.
+20. Members shall have the choice to edit their location during and after signup.
    
 ### Profile page
-24. Members shall have their name, profile picture(empty if not uploaded), location(if entered), the things they are good at,
+26. Members shall have their name, profile picture(empty if not uploaded), location(if entered), the things they are good at,
 and their interests on their profile page.
-24. Members shall be able to edit their profile page anytime.
-24. The timeline of a member shall contain the events that the members will be attending.
-24. The timeline of a member shall be visible to other members only if the other member is following them.
-24. A separate page for messages shall be accessible from the profile page.
+26. Members shall be able to edit their profile page anytime.
+26. The timeline of a member shall contain the events that the members will be attending.
+26. The timeline of a member shall be visible to other members only if the other member is following them.
+26. A separate page for messages shall be accessible from the profile page.
 
 ### Badges
-29. The badges of a member shall be visible to every other member and guest.
-29. The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" badge.
-29. The members who have given/taken more than 10 services from a newcomer shall have a "mentor" badge.
-29. The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" badge.
-29. The members who have given/taken more than 20 services shall have the regular badge.
-29. The members who have organized more than 10 services shall have the "community builder" badge.
+31. The badges of a member shall be visible to every other member and guest.
+31. The members whose profiles are younger than 3 months or have given/taken less than or equal to 10 services shall have the "newcomer" badge.
+31. The members who have given/taken more than 10 services from a newcomer shall have a "mentor" badge.
+31. The members who have given/taken more than 20 services from a newcomer shall have the "super mentor" badge.
+31. The members who have given/taken more than 20 services shall have the regular badge.
+31. The members who have organized more than 10 services shall have the "community builder" badge.
 
 ### Reputation
-35. Every member shall have reputation points.
-35. New members shall have 10 reputation points by default after sign-up.
-35. After every service, the member(s) who took the service are asked to rate the member who gave the service.
-35. In the rating, the receiving member(s) shall rate the member who offered the service from 0 to 5.
-35. This rating shall be added to the member's reputation points.
-35. In the case of no show, the member shall lose 10 reputation points.
-35. If the receiver or the offerer cancels the service after the cancellation deadline that the offerer has set, they lose 5 reputation points.
-35. If the offerer fails to choose a receiver until 5 days before the service, the offerer loses 5 reputation points.
-35. A member's reputation points cannot go below 0.
+37. Every member shall have reputation points.
+37. New members shall have 10 reputation points by default after sign-up.
+37. After every service, the member(s) who took the service are asked to rate the member who gave the service.
+37. In the rating, the receiving member(s) shall rate the member who offered the service from 0 to 5.
+37. This rating shall be added to the member's reputation points.
+37. In the case of no show, the member shall lose 10 reputation points.
+37. If the receiver or the offerer cancels the service after the cancellation deadline that the offerer has set, they lose 5 reputation points.
+37. If the offerer fails to choose a receiver until 5 days before the service, the offerer loses 5 reputation points.
+37. A member's reputation points cannot go below 0.
 
 
 ## Services
 
 ### Searching for a service
-44. There shall be a search functionality in the "services" page.
-44. Members shall be able to enter any word in the search bar.
-44. Members shall have the choice to select a location.
-44. If nothing comes up in the search results, members shall see the link to the "request service" page.
-44. The services given by newcomers shall be promoted in the search mechanism.
+46. There shall be a search functionality in the "services" page.
+46. Members shall be able to enter any word in the search bar.
+46. Members shall have the choice to select a location.
+46. The services given by newcomers shall be promoted in the search mechanism.
 
 ### Offering a service
-49. Members shall be able to give any kind of service.
+50. Members shall be able to give any kind of service.
 49. When creating a service, members shall enter the title of the service, a description, the estimated duration, the location,
-   the maximum number of receivers, select related tags, what day and time they can offer it, the frequency and the deadline for cancelling the service.
+   the maximum number of receivers, select related tags.
+    
+50. Members shall choose if the service is repeating or not. 
+    1. if the service is repeating, the members shall choose the first slot of the service, and the frequency.
+    1. if the service is not repeating, the members shall choose a date and time for a slot and add it.
+50. Members shall select the deadline for cancellation.
+50. Members shall select the duration of the service.
+50. the duration of a service cannot be less than 1 hour.
 49. The deadline for cancelling a service shall not be less than a day.
 49. Once a service is created, the service shall have its own page.
 49. When a member offers a new kind of service, their followers shall receive an email.
@@ -82,23 +89,23 @@ and their interests on their profile page.
 49. Members who have more than 100 credits shall not be able to open a new service or give a service.
 
 ### Getting a service
-58. When a member signs up for a service, the time credits equivalent to the service's duration are blocked from their account.
-58. Members who don't have enough credits (including the blocked credits) shall not be able to sign-up to a service.
+64. When a member signs up for a service, the time credits equivalent to the service's duration are blocked from their account.
+65. Members who don't have enough credits (including the blocked credits) shall not be able to sign-up to a service.
 58. A member shall not be able to book for more than one service for the same time slot.
 58. When the offerer approves of the receiver of the service, the receiver gets an email with the link to the service's page, and the email of the offerer.
 
 ### Manage service page
-62. Only the offerer shall be able to access the manage service page.
+68. Only the offerer shall be able to access the manage service page.
 62. The offerer shall be able to add more time slots for the service from the service management page.
 62. The offerer shall not be able to add slots that have less than 5 days to the day of the service.
 62. When a member signs up for a service, the offerer gets a message that contains the name of the service, the name of the member and the time slot they signed up for.
-62. If more than one member signs-up for a service for the same time slot, the offerer should choose one.
+62. If more than one member signs-up for a service for the same time slot, the offerer shall choose one.
 62. The system shall count the number of times a receiver was rejected from taking a service.
 62. The order that the members who signed up for the same service and time slot is listed shall be from the one who was rejected the most to least.
 62. If the offerer fails to choose a receiver by 5 days before the service, that service is cancelled, and the offerer loses 5 reputation points.
 
 ### Requesting a service
-68. Members who don't have enough credits shall not be able to request a service.
+76. Members who don't have enough credits shall not be able to request a service.
 68. If a member searches for a service and can't find it, they shall be able to request it.
 68. Requesting a service, members shall be asked to enter the name, a short description, the estimated duration, the location,
    select related tags, and the days that they request it.
@@ -111,7 +118,7 @@ and their interests on their profile page.
 68. Once that service is created, the member who requested it gets a message with a link to the "manage service" page.
 
 ### Service page
-77. The "Ongoing service" page shall have the name, description, time, location of the service.
+85. The "Ongoing service" page shall have the name, description, time, location of the service.
 77. The "Ongoing service" page shall have the name and emails of the parties attending the service as well as a link to their profile page.
 77. The page shall have a  "report no show" button next to the offerer's, and the receiver(s)'s  information in case a party does not show up.
 77. If the service has only one receiver, the "report no show" button automatically ends the service.
@@ -122,13 +129,13 @@ and their interests on their profile page.
 77. After the service is over, the receiver(s) and offerer shall click the "end service" button.
 
 ### Feedback
-83. After the two parties click the "end service" button, they are directed to the feedback page.
+91. After the two parties click the "end service" button, they are directed to the feedback page.
 83. They shall be asked to rate each other from 0 to 5.
 83. Every feedback a member makes shall give them 1 reputation point.
 83. In the case of no show, one of the parties shall
 
 ### Time credits
-87. Every member shall have 2 credits after sign-up.
+95. Every member shall have 2 credits after sign-up.
 87. Members shall have at most 100 time credits.
 87. Time credits shall increase or decrease one or more hours at a time (no minutes).
 87. Time credits shall be given/taken once the service is over.
@@ -136,7 +143,7 @@ and their interests on their profile page.
 
 
 ## Events
-92. Members shall be able to create events.
+100. Members shall be able to create events.
 92. Members shall not lose/gain time credits by creating/joining an event.
 92. There shall be no limit to the number of people joining an event.
 92. When creating an event, the member shall be asked to enter the name of the event, a short description, select tags, enter a location,
@@ -145,13 +152,13 @@ and their interests on their profile page.
 92. If a member does not join an event that they signed-up for, they don't get their deposited time credits back.
 
 ### Searching for an event
-98. There shall be a search functionality in the "events" page.
+106. There shall be a search functionality in the "events" page.
 98. Members shall be able to enter any word in the search bar.
 98. Members shall have the choice to select a location.
 98. The events created by newcomers shall be promoted in the search mechanism.
 
 ## Administrators
-102. Members shall be able to report services.
+110. Members shall be able to report services.
 102. Members shall be able to report other members.
 102. Admins shall receive all the report tickets.
 102. Admins shall be able to browse any services, events and remove them.
