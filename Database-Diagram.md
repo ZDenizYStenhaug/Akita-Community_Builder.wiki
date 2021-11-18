@@ -1,1 +1,1 @@
-s
+![databaseDiagram](images/diagrams/databaseDiagram.png)
