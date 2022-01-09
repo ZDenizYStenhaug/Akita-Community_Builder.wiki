@@ -132,7 +132,6 @@ and their interests on their profile page.
 91. After the two parties click the "end service" button, they are directed to the feedback page.
 83. They shall be asked to rate each other from 0 to 5.
 83. Every feedback a member makes shall give them 1 reputation point.
-83. In the case of no show, one of the parties shall
 
 ### Time credits
 95. Every member shall have 2 credits after sign-up.
