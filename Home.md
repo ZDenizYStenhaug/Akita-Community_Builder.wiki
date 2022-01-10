@@ -18,3 +18,4 @@ The pages below contain the requirements and additional documentation like user 
 ## Design
 The page below ccontains the design diagrams concerning the core features of this project: creating a service, getting a service and giving feedback
 + [Design Diagrams](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Design-Diagrams)
++ [Diagrams Revised](https://github.com/ZeynepDYilmaz/swe573-Project/wiki/UML-diagrams---revised)
