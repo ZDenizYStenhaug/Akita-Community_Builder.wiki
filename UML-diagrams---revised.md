@@ -1,5 +1,10 @@
+* database diagram
+![database](images/diagrams/databaseDiagramRevised.png)
+
 * models
+
+![models](images/diagrams/modelsRevised.png)
 
 * service classes
 
-* database diagram
+![servies](images/diagrams/serviceClassDiagrams.png)
