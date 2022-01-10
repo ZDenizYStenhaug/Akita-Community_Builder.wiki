@@ -10,7 +10,8 @@
 # [Design][designDiagrams]
 * [class diagrams][classDiagrams]
 * [database diagram][databaseDiagram]
-* [sequence diagrams][sequenceDiagrams]
+* [sequence diagrams][sequenceDiagrams] 
+* [diagrams revised][diagramsRevised]
 
 # Research
 * [Wikidata][wikidata]
@@ -28,6 +29,7 @@
 [databaseDiagram]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Database-Diagram
 [classDiagrams]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Class-Diagrams
 [sequenceDiagrams]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Sequence-Diagrams
+[diagramsREvised]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/UML-diagrams---revised
 
 [wikidata]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Wikidata
 [git]: https://github.com/ZeynepDYilmaz/swe573-Project/wiki/Git
